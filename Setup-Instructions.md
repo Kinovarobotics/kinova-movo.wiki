@@ -10,7 +10,7 @@ You will need to install several development packages to develop on MOVO.
 Some of these are external to Kinova, and others are Kinova packages. If you have any issues with installation of Kinova packages, get in touch with us at support@kinova.ca. For any issues specifically with external libraries, the support team for those libraries are probably the best bet for fixing issues. But we are happy to answer any questions you and help with any issues you have getting set up to develop with MOVO.
 This section will direct you through the installation processes. 
 
-##ROS
+## ROS
 
 Install ROS: [ROS Ubuntu installation external link]http://wiki.ros.org/indigo/Installation/Ubuntu  
 following all steps in the Installation section. Perform the recommended install of ros-indigo-desktop-full, and make sure to follow the step to edit your .bashrc file, adding the ROS environment variables with source /opt/ros/indigo/setup.bash.
