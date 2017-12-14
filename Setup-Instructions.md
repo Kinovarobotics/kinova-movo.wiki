@@ -21,11 +21,11 @@ Note: It is normal for the ROS installation to take a relatively long time. Ther
 
 ## MoveIt!
 
-Install MoveIt!: [MoveIt! installation external link]http://moveit.ros.org/install  (follow instructions for Indigo)
+Install MoveIt!: [MoveIt! installation external link](http://moveit.ros.org/install)  (follow instructions for Indigo)
 
 ## Gazebo
 
-Install Gazebo: [Gazebo installation external link]http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install
+Install Gazebo: [Gazebo installation external link](http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install)
 
 ## Freenect
 
@@ -33,7 +33,7 @@ Install Freenect2:
 - Create a directory Software with a sub-directory kinova.  
 `mkdir -p ~/Software/kinova` . 
 `cd ~/Software` .
-- Get [libfreenect2] (https://github.com/OpenKinect/libfreenect2 ). Follow the installation instructions for Linux, downloading and installing required components. Follow the instructions for Ubuntu 14.04.  
+- Get [libfreenect2] (https://github.com/OpenKinect/libfreenect2). Follow the installation instructions for Linux, downloading and installing required components. Follow the instructions for Ubuntu 14.04.  
 - In terms of optional components, follow the instructions to Install OpenNI2, and, if possible, install OpenCL. You do not need CUDA. Do NOT follow the steps to install CUDA. The libfreenect2 instructions will have you download the wrong NVIDIA drivers, and will cause you to waste a day trying to figure out why your computer has locked you out.
 - Follow the instructions to build freenect. Replace the line 
 `cmake .. -DCMAKE_INSTALL_PREFIX=$HOME/freenect2 `
