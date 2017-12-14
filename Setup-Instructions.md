@@ -9,7 +9,6 @@
 - [Connecting to MOVO platform](#connecting-to-movo-platform)
 - [Navigation in Gazebo](#navigation-in-gazebo)
     - [Installation](#installation)
-        -[Create map if needed](#create-map-if-needed)
     - [Testing navigation](#testing-navigation)
 
 
