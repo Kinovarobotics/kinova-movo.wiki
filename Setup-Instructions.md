@@ -1,8 +1,21 @@
+# Table of Contents
+- [Requirements](#important)
+- [Software Installations](#software-installations)
+    - [ROS](#ros)
+    - [MoveIt!](#moveit!)
+    - [Gazebo](#gazebo)
+    - [Freenect2](#freenect2)
+    - [Kinova MOVO package Install on development computer](#kinova-movo-package-install-on-development-computer)
+- [Connecting to MOVO platform](#connecting-to-movo-platform)
+- [Navigation in Gazebo](#navigation-in-gazebo)
+    - [Installation](#installation)
+        -[Create map if needed](#create-map-if-needed)
+    - [Testing navigation](#testing-navigation)
 
 
 # Requirements
 
-(OS and hardware): MOVO if officially supported only on Ubuntu 14.04 Trusty, x64 platform (core i5, core i7), 8GB RAM
+(OS and hardware): MOVO is officially supported only on Ubuntu 14.04 Trusty, x64 platform (core i5, core i7), 8GB RAM
 
 # Software Installations
 
@@ -27,7 +40,7 @@ Install MoveIt!: [MoveIt! installation external link](http://moveit.ros.org/inst
 
 Install Gazebo: [Gazebo installation external link](http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install)
 
-## Freenect
+## Freenect2
 
 Install Freenect2:
 - Create a directory Software with a sub-directory kinova.  
@@ -52,7 +65,7 @@ eigen3-config.cmake
 Make sure the FindEigen3.cmake file is in your cmake folder. The Eigen3 installer assumes the system uses cmake-2.8:
 `sudo cp /usr/share/cmake-2.8/Modules/FindEigen3.cmake /usr/share/<cmake-your_version>/Modules/`
 
-## Kinova MOVO package Install on the development computer
+## Kinova MOVO package Install on development computer
 
 Install the kinova-movo package 
 - `cd ~/Software/kinova` and clone the repository: `git clone https://github.com/Kinovarobotics/kinova-movo.git`
@@ -80,7 +93,7 @@ For the real robot:
     - Change directory back to the root of the ROS catkin workspace, ~/movo_ws with: `cd  ..`
     - Build the package: `catkin_make`
 
-# Connecting to the MOVO platform
+# Connecting to MOVO platform
 
 - The development PC can be connected to MOVO in one of two ways:
     - As a wired connection using the RJ45 connector (Ethernet) on the HMI, or 
