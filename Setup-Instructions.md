@@ -70,13 +70,13 @@ Install the kinova-movo package
 - `cd ~/Software/kinova` and clone the repository: `git clone https://github.com/Kinovarobotics/kinova-movo.git`
 - Create a workspace: `mkdir ~/movo_ws`
 - Link the MOVO files to the workspace: `ln -s ~/Software/kinova/kinova-movo/ ~/movo_ws/src/ `
-OR change the folder name: ``mv ~/Software/kinova/kinova-movo/ ~/movo_ws/src
+OR change the folder name: `mv ~/Software/kinova/kinova-movo/ ~/movo_ws/src`
 - `cd ~/movo_ws/src`
 
 Edit the items that are needed
 - Open your `.bashrc` file and add: `source ~/movo_ws/devel/setup.bash` . 
-- Re-source your .bashrc with source ~/.bashrc.
-- Open the file ``~/movo_ws/src/movo_network/movo_network_config.bash
+- Re-source your .bashrc with `source ~/.bashrc`.
+- Open the file `~/movo_ws/src/movo_network/movo_network_config.bash`
 - If you are not working on the robot (simulation environment), then set `ROBOT_NETWORK` to be `eth0` or whatever network interface you are using.
 
 For the real robot:
@@ -87,9 +87,9 @@ For the real robot:
 - Create a ROS catkin workspace:
     - `cd ~/movo_ws/src`
     - Open your .bashrc and add: `source /opt/ros/indigo/setup.bash` . Make sure to re-source `~/.bashrc` . 
-    - `catkin_init_workspace` -  this will initialize the catkin workspace, creating a top-level `CMakeLists.txt` file. NOTE: If you are using the Anaconda Python distribution, there is a known conflict with ROS that will prevent catkin from working properly.  To work around this, go into `~/.bashrc` , find a line that looks like `export PATH=/home/username/anaconda3/bin:$PATH` , and comment it out. (Remember to re-source your .bashrc file afterwards). To use Anaconda again, simply uncomment the line.
+    - `catkin_init_workspace` -  this will initialize the catkin workspace, creating a top-level `CMakeLists.txt` file. NOTE: If you are using the Anaconda Python distribution, there is a known conflict with ROS that will prevent catkin from working properly.  To work around this, go into `~/.bashrc` , find a line that looks like `export PATH=/home/username/anaconda3/bin:$PATH`. Comment this line out. (Remember to re-source your .bashrc file afterwards). To use Anaconda again, simply uncomment the line.
 - Build the workspace:
-    - Change directory back to the root of the ROS catkin workspace, ~/movo_ws with: `cd  ..`
+    - Change directory back to the root of the ROS catkin workspace, `~/movo_ws` with: `cd  ..`
     - Build the package: `catkin_make`
 
 # Connecting to MOVO platform
