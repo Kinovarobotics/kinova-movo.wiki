@@ -2,7 +2,7 @@
 - [Requirements](#important)
 - [Software Installations](#software-installations)
     - [ROS](#ros)
-    - [MoveIt!](#moveit!)
+    - [MoveIt!](#moveit)
     - [Gazebo](#gazebo)
     - [Freenect2](#freenect2)
     - [Kinova MOVO package Install on development computer](#kinova-movo-package-install-on-development-computer)
