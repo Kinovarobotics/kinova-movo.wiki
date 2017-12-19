@@ -19,7 +19,7 @@
 # Software Installations
 
 You will need to install several development packages to develop on MOVO.
-Some of these are external to Kinova, and others are Kinova packages. If you have any issues with installation of Kinova packages, get in touch with us at support@kinova.ca. For any issues specifically with external libraries, the support team for those libraries are probably the best bet for fixing issues. But we are happy to answer any questions you and help with any issues you have getting set up to develop with MOVO.
+Some of these are external to Kinova, and others are Kinova packages. If you experience any roadblocks with installation of Kinova packages, please report an issue here. For any issues specifically with external libraries, the support team for those libraries are probably the best bet for getting fixes. However, we are happy to answer any questions you have and offer help with any issues you have getting set up to develop with MOVO.
 This section will direct you through the installation processes. 
 
 ## ROS
