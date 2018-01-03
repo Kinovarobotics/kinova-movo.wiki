@@ -101,7 +101,7 @@ The MOVO code base comes with several Python scripts provided as examples and de
 
 Depending on the format these can be launched with either `rosrun` or `roslaunch`.
 
-## Demo presented at IROS
+## Demo presented at IROS 2017
 - The source code is in `/home/movo/movo_ws/src/movo_common/si_utils/demo1.py`
 - To run: 
     - ssh onto movo2
