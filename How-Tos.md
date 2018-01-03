@@ -1,11 +1,27 @@
 # Table of Contents
-**Under construction**
+- [Introduction](#introduction)
+- [Establish communication between remote development PC and MOVO](#establish-communication-between-remote-development-pc-and-movo)
+- [Check communication between robot and remote computer is working properly](#check-communication-between-robot-and-remote-computer-is-working-properly)
+- [Reconfigure parameters with real robot](#reconfigure-parameters-with-real-robot)
+- [Find Kinect serial number](#find-kinect-serial-number)
+- [Update code base on movo1 and movo2 PCs](#update-code-base-on-movo1-and-movo2-pcs)
+- [Diagnosing issues with MOVO at boot up](#diagnosing-issues-with-movo-at-boot-up)
+- [Examples and demos](#examples-and-demos)
+    - [Demo presented at IROS 2017](#demo-presented-at-iros-2017)
+    - [Pick and place demo](#pick-and-place-demo)
+    - [Other examples provided](#other-examples-provided)
+- [Creating a map with real robot](#creating-a-map-with-real-robot)
+- [Navigating in a map in rviz with real robot](#navigating-in-a-map-in-rviz-with-real-robot)
+- [Operating robot in direct teleop mode with real robot](#operating-robot-in-direct-teleop-mode-with-real-robot)
+- [Operating robot in assisted teleop mode with real robot](#operating-robot-in-assisted-teleop-mode-with-real-robot)
+- [Creating a map with virtual robot](#creating-a-map-with-virtual-robot)
+- [Navigating in a map with virtual robot](#navigating-in-a-map-with-virtual-robot)
 
 # Introduction
 This page will contain instructions on how to carry out some basic tasks with MOVO.
 It will also highlight some examples and demos.
 
-# Establish communication between between remote development PC and MOVO
+# Establish communication between remote development PC and MOVO
 The connection can be made either with wire Ethernet or via wifi (SSID is MoVoWifi). In either case, MOVO will provide an IP address to the development PC through DHCP.
 
 On the remote computer (development PC), edit the file
@@ -19,7 +35,7 @@ Edit the `/etc/hosts` file and make sure the following two lines are present:
 - 10.66.171.2 movo1
 - 10.66.171.1 movo2 
 
-# Check that communication between robot and remote computer is working properly
+# Check communication between robot and remote computer is working properly
 - Once the Ethernet connection is established and the development PC has an IP address in the range 10.66.171.x, check that you can ping the different MOVO internal peripherals:
 10.66.171.1 for movo2 PC
 10.66.171.2 for movo1 PC
