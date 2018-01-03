@@ -30,17 +30,17 @@ Edit the `/etc/hosts` file and make sure the following two lines are present:
 10.66.171.16 for the left arm base (will reply even if no arm is installed)
 - Check that you can ssh into movo1 and movo2 onboard computers. To set up an ssh connection:
     - Open terminal
-    - ssh-keygen -t rsa
+    - `ssh-keygen -t rsa`
     - Press enter to all the prompts (`Enter file` -> press enter, `y/n` -> press 'y' and `Enter, Enter passphrase`, press Enter)
-    - ssh-copy-id movo@movo1
-    - Type yes, and Enter
-    - Enter the common password: Welcome00
-    - Type ssh movo@movo1 to connect to movo1. Then in another terminal ssh movo@movo2
+    - `ssh-copy-id movo@movo1`
+    - Type `yes`, and `Enter`
+    - Enter the common password: `Welcome00`
+    - Type `ssh movo@movo1` to connect to movo1. Then in another terminal `ssh movo@movo2`
 - Ensure that you can list the rostopics, but also echo different rostopics
 
 # Reconfigure parameters with real robot
 - Open terminal
-- rosrun rqt_reconfigure rqt_reconfigure
+- `rosrun rqt_reconfigure rqt_reconfigure`
 - Play with the sliders for dynamic reconfiguration (no need to reboot the robot)
 
 # Find Kinect serial number
