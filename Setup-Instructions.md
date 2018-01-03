@@ -1,5 +1,5 @@
 # Table of Contents
-- [Requirements](#important)
+- [Requirements](#requirements)
 - [Software Installations](#software-installations)
     - [ROS](#ros)
     - [MoveIt!](#moveit)
