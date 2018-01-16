@@ -100,12 +100,12 @@ For the real robot:
 - Remote SSH onto movo: ssh movo@10.66.171.1  You will be prompted for the password; use Welcome00
 - To enable tele-operation with the joystick, connect on the development computer. Open a terminal on the dev computer and type:
     - `cd ~/movo_ws`
-    - `sws`
-    - `roslaunch movo_remote_teleop movo_remove_teleop.launch`
+    - `sws` # alias sws='source ./devel/setup.bash' defined in .bashrc
+    - `roslaunch movo_remote_teleop movo_remote_teleop.launch`
 - Enabling tele-operation with the joystick connect directly on movo. Open an ssh session on MOVO as described above, and:
     - `cd ~/movo_ws`
-    - `sws`
-    - `roslaunch movo_remote_teleop movo_remove_teleop.launch`
+    - `sws` # alias sws='source ./devel/setup.bash' defined in .bashrc
+    - `roslaunch movo_remote_teleop movo_remote_teleop.launch`
 
 # Navigation in Gazebo
 ## Installation
