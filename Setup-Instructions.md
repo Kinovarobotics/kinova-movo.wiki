@@ -28,9 +28,9 @@ Install ROS: [ROS Ubuntu installation external link](http://wiki.ros.org/indigo/
 following all steps in the Installation section. Perform the recommended install of ros-indigo-desktop-full, and make sure to follow the step to edit your .bashrc file, adding the ROS environment variables with source /opt/ros/indigo/setup.bash.
 
 Install additional packages: 
-```
-sudo apt-get install ros-indigo-control-toolbox ros-indigo-moveit-core ros-indigo-costmap-2d ros-indigo-move-base ros-indigo-jsk-recognition ros-indigo-controller-manager ros-indigo-gazebo-ros* ros-indigo-hector* ros-indigo-rviz-imu-plugin ros-indigo-robot-pose-ekf ros-indigo-robot-localization ros-indigo-yocs-cmd-vel-mux ros-indigo-joint-* ros-indigo-grasp-planning-graspit-ros ros-indigo-jaco-graspit-sample ros-indigo-graspit-tools libsuitesparse-dev ros-indigo-costmap-converter ros-indigo-libg2o ros-indigo-eigen-conversions ros-indigo-eigen-stl-containers libeigen3-dev ros-indigo-trac-ik ros-indigo-moveit ros-indigo-ros-controllers ros-indigo-map-server
-```
+`
+sudo apt-get install ros-indigo-control-toolbox ros-indigo-moveit-core ros-indigo-costmap-2d ros-indigo-move-base ros-indigo-jsk-recognition ros-indigo-controller-manager ros-indigo-gazebo-ros* ros-indigo-hector* ros-indigo-rviz-imu-plugin ros-indigo-robot-pose-ekf ros-indigo-robot-localization ros-indigo-yocs-cmd-vel-mux ros-indigo-joint-* ros-indigo-grasp-planning-graspit-ros ros-indigo-jaco-graspit-sample ros-indigo-graspit-tools libsuitesparse-dev ros-indigo-costmap-converter ros-indigo-libg2o ros-indigo-eigen-conversions ros-indigo-eigen-stl-containers libeigen3-dev ros-indigo-trac-ik ros-indigo-moveit ros-indigo-ros-controllers ros-indigo-map-server ros-indigo-amcl ros-indigo-global-planner
+`
 
 Note: It is normal for the ROS installation to take a relatively long time. There are a lot of packages to install. 20-30 minutes is not unusual for this step.
 
