@@ -26,7 +26,7 @@ There are two methods that can be used to install the software packages:
 - Manual installation process
 
 ## Automated installation script
-To perform an automated installation, follow the steps on [this page](https://github.com/Kinovarobotics/kinova-movo/tree/master/movo_remote_pc_setup). After cloning the kinova-movo repository, an interactive bash script, setup_remote_pc is run to automate the installation.
+To perform an automated installation, follow the steps on [this page](https://github.com/Kinovarobotics/kinova-movo/tree/master/movo_remote_pc_setup). After cloning the `kinova-movo` repository, an interactive bash script - `setup_remote_pc` - is run to automate the installation.
 
 If you experience issues with the automated installer, you can try with the manual install process. We encourage users to try the automated script first however.
 
