@@ -1,15 +1,14 @@
 # Table of Contents
 - [Requirements](#requirements)
 - [Software Installations](#software-installations)
-    - [ROS](#ros)
-    - [MoveIt!](#moveit)
-    - [Gazebo](#gazebo)
-    - [Freenect2](#freenect2)
-    - [Kinova MOVO package Install on development computer](#kinova-movo-package-install-on-development-computer)
+    - [Automated installation script](#automated-installation-script)
+    - [Manual installation](#manual-installation)
+        - [ROS](#ros)
+        - [MoveIt!](#moveit)
+        - [Gazebo](#gazebo)
+        - [Freenect2](#freenect2)
+        - [Kinova MOVO package Install on development computer](#kinova-movo-package-install-on-development-computer)
 - [Connecting to MOVO platform](#connecting-to-movo-platform)
-- [Navigation in Gazebo](#navigation-in-gazebo)
-    - [Installation](#installation)
-    - [Testing navigation](#testing-navigation)
 
 
 # Requirements
@@ -19,10 +18,21 @@
 # Software Installations
 
 You will need to install several development packages to develop on MOVO.
-Some of these are external to Kinova, and others are Kinova packages. If you experience any roadblocks with installation of Kinova packages, please report an issue here. For any issues specifically with external libraries, the support team for those libraries are probably the best bet for getting fixes. However, we are happy to answer any questions you have and offer help with any issues you have getting set up to develop with MOVO.
+Some of the packages are external to Kinova, and others are Kinova packages. If you experience any roadblocks with installation of Kinova packages, please report an issue here. For any issues specifically with external libraries, the support team for those libraries are probably the best bet for getting fixes. However, we are happy to answer any questions you have and offer help with any issues you have getting set up to develop with MOVO.
 This section will direct you through the installation processes. 
 
-## ROS
+There are two methods that can be used to install the software packages:
+- Automated installation script
+- Manual installation process
+
+## Automated installation script
+To perform an automated installation, follow the steps on [this page](https://github.com/Kinovarobotics/kinova-movo/tree/master/movo_remote_pc_setup). After cloning the kinova-movo repository, an interactive bash script, setup_remote_pc is run to automate the installation.
+
+If you experience issues with the automated installer, you can try with the manual install process. We encourage users to try the automated script first however.
+
+## Manual installation
+
+### ROS
 
 Install ROS: [ROS Ubuntu installation external link](http://wiki.ros.org/indigo/Installation/Ubuntu)  
 following all steps in the Installation section. Perform the recommended install of ros-indigo-desktop-full, and make sure to follow the step to edit your .bashrc file, adding the ROS environment variables with source /opt/ros/indigo/setup.bash.
@@ -34,15 +44,15 @@ sudo apt-get install ros-indigo-control-toolbox ros-indigo-moveit-core ros-indig
 
 Note: It is normal for the ROS installation to take a relatively long time. There are a lot of packages to install. 20-30 minutes is not unusual for this step.
 
-## MoveIt!
+### MoveIt!
 
 Install MoveIt!: [MoveIt! installation external link](http://moveit.ros.org/install)  Follow instructions for Indigo
 
-## Gazebo
+### Gazebo
 
 Install Gazebo: [Gazebo installation external link](http://gazebosim.org/tutorials?tut=install_ubuntu&cat=install)
 
-## Freenect2
+### Freenect2
 
 Install Freenect2:
 - Create a directory Software with a sub-directory kinova.  
@@ -67,7 +77,7 @@ eigen3-config.cmake
 Make sure the FindEigen3.cmake file is in your cmake folder. The Eigen3 installer assumes the system uses cmake-2.8:
 `sudo cp /usr/share/cmake-2.8/Modules/FindEigen3.cmake /usr/share/<cmake-your_version>/Modules/`
 
-## Kinova MOVO package Install on development computer
+### Kinova MOVO package Install on development computer
 
 Install the kinova-movo package 
 - `cd ~/Software/kinova` and clone the repository: `git clone https://github.com/Kinovarobotics/kinova-movo.git`
@@ -109,41 +119,6 @@ For the real robot:
     - `cd ~/movo_ws`
     - `sws` # alias sws='source ./devel/setup.bash' defined in .bashrc
     - `roslaunch movo_remote_teleop movo_remote_teleop.launch`
-
-# Navigation in Gazebo
-## Installation
-1. Install the navigation stack:
-    `sudo apt-get install ros-indigo-navigation`
-2. Install gmapping:
-     `sudo apt-get install ros-indigo-slam-gmapping`
-3. **SIMULATION ONLY** Set up the odometry flag so that the robot will estimate pose using pure ROS calls and not the sensor fusion on the robot (**Note:** This is only for the simulation robot. For the real robot this should NOT be set to false)
-    - Edit the movo_config.sh file: `~/movo_ws/src/movo_common/movo_config/movo_config.sh`
-        - Change line 27 to false: `export MOVO_USE_PLATFORM_ODOMETRY=false`
-4. Close all windows or re-source your .bashrc
-
-### Create a map if needed (Skip if you already have one)
-1. If you are in simulation, launch gazebo:  roslaunch movo_gazebo movo.launch
-2. Launch the gmapping node: roslaunch movo_navigation_apps gmapping_demo.launch
-Change the topic of Fixed Frame to base_link
-3. Startup an rviz to see the map you're generating: 
-    - `rosrun rviz rviz`
-    - Add map visualizer - select topic `/map`
-    - Add robotModel visualizer
-4. Drive the robot around using the joystick until you have a good map of the room using the tele-op node
-5. Save the map
-    - `save_map simulation_room`
-    - If you encounter error when saving, make sure your `save_map` function is your bashrc has the absolute path to the folder specified (e.g: `/home/username/catkin_ws/src/movo_v1/movo_common/movo_navigation/movo_navigation_apps/`...)
-
-## Testing navigation
-1. Launch gazebo: `roslaunch movo_gazebo movo.launch`
-2. Run the custom rviz viewer from Stanley: `roslaunch movo_viz view_robot.launch function:=map_nav`
-3. Launch autonomous navigation with the correct flags: `roslaunch movo_navigation_apps 2d_map_nav_demo.launch map_file:=simulation_room sim:=true`
-4. Give a 2d pose estimate using RVIZ (the screen that you just launched will prompt you to do so). The robot will localize by driving in a circle
-5. Send the robot to a place in the world using 2D Nav Points in RVIZ and watch your robot drive around!
-
-
-
-
 
 
 
