@@ -1,5 +1,6 @@
 # Table of Contents
-- [Requirements](#requirements)
+- [MOVO User Guide](#movo-user-guide)
+- [MOVO Development Requirements](#movo-development-requirements)
 - [Software Installations](#software-installations)
     - [Automated installation script](#automated-installation-script)
     - [Manual installation](#manual-installation)
@@ -10,8 +11,15 @@
         - [Kinova MOVO package Install on development computer](#kinova-movo-package-install-on-development-computer)
 - [Connecting to MOVO platform](#connecting-to-movo-platform)
 
+# MOVO User Guide
+The MOVO User Guide is available on the kinova-movo Github repository as a [zip package](https://github.com/Kinovarobotics/kinova-movo/blob/master/MOVO_getting_started.zip).
 
-# Requirements
+**Instructions:**
+1. Download the zip package and extract the files onto your local computer
+2. Open the "Getting started with MOVO" folder
+3. Open index.html in a web browser. (We recommend Firefox or Chrome for best results)
+
+# MOVO Development Requirements
 
 (OS and hardware): MOVO is officially supported only on Ubuntu 14.04 Trusty, x64 platform (core i5, core i7), 8GB RAM
 
