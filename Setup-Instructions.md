@@ -19,6 +19,8 @@ The MOVO User Guide is available on the kinova-movo Github repository as a [zip 
 2. Open the "Getting started with MOVO" folder
 3. Open index.html in a web browser. (We recommend Firefox or Chrome for best results)
 
+The User Guide, like the MOVO platform, is in BETA, and will be expanded over time. Please feel free to use "Issues" to share any comments on the docs and make any documentations requests.
+
 # MOVO Development Requirements
 
 (OS and hardware): MOVO is officially supported only on Ubuntu 14.04 Trusty, x64 platform (core i5, core i7), 8GB RAM
