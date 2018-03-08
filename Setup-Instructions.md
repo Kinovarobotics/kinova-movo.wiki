@@ -16,7 +16,7 @@ The MOVO User Guide is available on the kinova-movo Github repository as a [zip 
 
 **Instructions to access user guide:**
 1. Download the zip package and extract the files onto your local computer
-2. Open the file index.html in a your preferred web browser. (We recommend Firefox or Chrome for best results)
+2. Open the file index.html in your preferred web browser. (We recommend Firefox or Chrome for best results)
 
 The User Guide, like the MOVO platform, is in BETA, and will be expanded over time. Please feel free to use "Issues" to share any comments on the docs and make any documentations requests.
 
