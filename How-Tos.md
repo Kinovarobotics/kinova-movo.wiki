@@ -96,6 +96,8 @@ Once the code base has been placed onto both movo’s PC, from /home/movo/movo_w
 - Repeat the same steps on movo2
 - Ensure that movo1, movo2 and the development PC contains the same version of the movo code base from the repo. Also ensure that they have the Kinect calibration data and that they have had `catkin_make` applied.
 
+See also [this disussion](https://github.com/orgs/Kinovarobotics/teams/movo-beta-program/discussions/27).
+
 # Diagnosing issues with MOVO at boot up
 - ssh into movo2: `ssh movo@movo2`
 - Type `movostop`
