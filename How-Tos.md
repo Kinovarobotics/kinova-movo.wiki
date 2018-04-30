@@ -32,8 +32,8 @@ In the **else** section, make the following changes:
 - If you want to work with the real robot, set `export ROS_MASTER_URI=http://MOVO2:11311/`. If you want to simulate the robot on the development PC, set `export ROS_MASTER_URI=http://$ROS_IP:11311/`.
 
 Edit the `/etc/hosts` file and make sure the following two lines are present:
-- 10.66.171.2 movo1
-- 10.66.171.1 movo2 
+- `10.66.171.2 movo1`
+- `10.66.171.1 movo2` 
 
 # Check communication between robot and remote computer is working properly
 - Once the Ethernet connection is established and the development PC has an IP address in the range 10.66.171.x, check that you can ping the different MOVO internal peripherals:
@@ -67,7 +67,7 @@ Edit the `/etc/hosts` file and make sure the following two lines are present:
 # Update code base on movo1 and movo2 PCs
 First, make sure you make a backup copy of the existing /home/movo/movo_ws directory on both movo1 and 2 PC before changing anything.
 - ssh into movo1
-- From the /home/movo directory, type `cp -r movo_ws movo_ws_v1.0.0`
+- From the `/home/movo directory`, type `cp -r movo_ws movo_ws_v1.0.0`
 - Repeat the same steps for movo2
 
 This directory contains the calibration data of your movo Kinect under `src/movo_common/movo_third_party/iai_kinect2/kinect2_bridge/data/<Kinect_serial_number>`
@@ -82,9 +82,9 @@ Here is how to connect to the movo PCs file system:
 - In the file explorer, click on Connect to Server on the lower left side and type: 
 `sftp://10.66.171.1/home/movo`  to connect to movo2 -OR- `sftp://10.66.171.2/home/movo`  to connect to movo1
 - The user is movo and the password is Welcome00 on both movo1 and 2.
-- The content of the github shall be placed/checkout under /home/movo/movo_ws/src
+- The content of the github shall be placed/checkout under `/home/movo/movo_ws/src`
 
-Once the code base has been placed onto both movo’s PC, from /home/movo/movo_ws/src:
+Once the code base has been placed onto both movo’s PC, from `/home/movo/movo_ws/src`:
 
 - ssh into movo1
 - `cd /home/movo/movo_ws/src`
@@ -92,7 +92,7 @@ Once the code base has been placed onto both movo’s PC, from /home/movo/movo_w
 - `catkin_init_workspace`
 - `cd /home/movo/movo_ws/`
 - `catkin_make clean`
-- `catkin_make'
+- `catkin_make`
 - Repeat the same steps on movo2
 - Ensure that movo1, movo2 and the development PC contains the same version of the movo code base from the repo. Also ensure that they have the Kinect calibration data and that they have had `catkin_make` applied.
 
