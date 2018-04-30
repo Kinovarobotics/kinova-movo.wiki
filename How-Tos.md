@@ -155,7 +155,7 @@ There must be around 20 cm between the two cans centered on the MOVO.
 - In a new terminal, launch teleop (if you want to teleop): `roslaunch movo_remote_teleop movo_remote_teleop.launch`
 - Drive the robot around to map the area.
 - When the map is finished, open a new terminal and save the generated map, replacing "mapname" with a name of your choosing: `rosrun map_server map_saver -f mapname`. 
-- Copy the generated .yaml and .pgm files to movo_ws/src/kinova-movo/movo_demos/maps 
+- Copy the generated .yaml and .pgm files to `movo_ws/src/kinova-movo/movo_demos/maps `
 - Quit the mapping and rviz sessions
 
 # Navigating in a map in rviz with real robot
