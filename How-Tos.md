@@ -150,16 +150,18 @@ There must be around 20 cm between the two cans centered on the MOVO.
 - Test movo text to speech: `rosrun si_utils voice_test.py`
 
 # Creating a map with real robot
-- Launch navigation: `o	roslaunch movo_navigation_apps gmapping.launch`.
-- In a new terminal, launch robot in Rviz: `roslaunch movo_viz view_robot.launch function:=mapping`.
+- In a terminal, launch the mapping tool on the Movo computer: `roslaunch movo_demos mapping.launch`.
+- In a new terminal, launch robot in Rviz: `roslaunch movo_viz view_robot.launch function:=mapping `.
 - In a new terminal, launch teleop (if you want to teleop): `roslaunch movo_remote_teleop movo_remote_teleop.launch`
 - Drive the robot around to map the area.
-- When the map is finished ssh into movo1 (`ssh movo@movo1`) and run `save_map <map_name>`. Alternatively, you can also save the map on your remote computer (do not ssh in this case).
+- When the map is finished, open a new terminal and save the generated map, replacing "mapname" with a name of your choosing: `rosrun map_server map_saver -f mapname`. 
+- Copy the generated .yaml and .pgm files to movo_ws/src/kinova-movo/movo_demos/maps 
+- Quit the mapping and rviz sessions
 
 # Navigating in a map in rviz with real robot
 - If needed, adapt the network configuration file to reflect this file (see set_movo_ros_master_network).
 - If needed, re-source the bashrc file.
-- Start robot in rviz in a map (you need a map for this functionality to work): `roslaunch movo_navigation_apps 2d_map_nav_demo.launch map_file:=<you map>`.
+- Start robot in rviz in a map (you need a map for this functionality to work): `roslaunch movo_demos map_nav.launch map_file:=mapname`.
 - In a new terminal, run rviz model: `roslaunch movo_viz view_robot.launch function:=map_nav`
 - In the Rviz interface, select <2D Pose Estimate> and give an estimate of the robot’s current pose and heading in the map. Note: To select the initial heading, hold the mouse button and rotate the arrow around before releasing your click (see image below). The real robot and simulated robot will turn on themselves.
 - Select Publish Point and click points in the map.
